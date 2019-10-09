@@ -1,0 +1,1 @@
+Elías Andri Harðarson - Verksmiðja 1 - Tölvubraut - Tækniskólinn
