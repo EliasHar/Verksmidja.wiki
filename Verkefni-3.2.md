@@ -1,0 +1,1 @@
+Verkefni 3.2 Geymslubox fyrir Arduino og breadboard
