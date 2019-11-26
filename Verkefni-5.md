@@ -7,3 +7,14 @@
     * Þá gerist ekkert mikið nema þú færð max ADC values
 * **5.3**
     * 9600 baud sýnir hversu mörg bit á sek
+* **5.4**
+    * 0, 1023 fyrir bilið sem það fær og breytir því í 0 til 255 fyrir ljósið af því það notar 0 til 255
+* **5.5**
+    * 1
+    * 2
+* **5.6**
+    * 1
+    * 2
+* **5.7**
+    * 1
+    * 2
