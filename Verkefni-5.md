@@ -9,7 +9,7 @@
     * 9600 baud sýnir hversu mörg bit á sek
 * **5.4** Photoresistor [Myndband](https://youtu.be/SMnjJP19P_0) [Kóði](https://github.com/EliasHar/Verksmidja1/blob/master/ArduinoKodi/PhotoResistor.ino)
     * 0, 1023 fyrir bilið sem það fær og breytir því í 0 til 255 fyrir ljósið af því það notar 0 til 255
-* **5.5** Ultrasonic Distance Sensor Það vildi ekki virka svo það er ekki myndband [Kóði](https://github.com/EliasHar/Verksmidja1/blob/master/ArduinoKodi/DistanceSensor.ino)
+* **5.5** Ultrasonic Distance Sensor [Myndband](https://youtu.be/PXoJP0yssQA) [Kóði](https://github.com/EliasHar/Verksmidja1/blob/master/ArduinoKodi/DistanceSensor.ino)
     * Er í kóðanum sem er fyrir ofan.
     * Lætur bíða áður en það er sent pulse, default er 1 sek.
 * **5.6** Mood Cue [Myndband](https://youtu.be/tTIy-blr-2g) [Kóði](https://github.com/EliasHar/Verksmidja1/blob/master/ArduinoKodi/Mood_Cue.ino)
