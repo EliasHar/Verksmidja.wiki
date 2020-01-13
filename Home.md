@@ -1,1 +1,1 @@
-Þetta er stuff í Verksmiðju 1
+Þetta er stuff í Verksmiðju
