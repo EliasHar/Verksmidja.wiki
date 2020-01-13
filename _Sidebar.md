@@ -4,3 +4,4 @@
    * [Verkefni 4 Blink og RGB LED](https://github.com/EliasHar/Verksmidja1/wiki/Verkefni-4)
    * [Verkefni 5 Arduino](https://github.com/EliasHar/Verksmidja1/wiki/Verkefni-5)
 # Verksmiðja 2
+   * [Datasheets](https://github.com/EliasHar/Verksmidja/wiki/Datasheets)
