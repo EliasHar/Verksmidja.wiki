@@ -6,3 +6,4 @@
 # Verksmiðja 2
    * [Datasheets](https://github.com/EliasHar/Verksmidja/wiki/Datasheets)
    * [Verkefni 2](https://github.com/EliasHar/Verksmidja/wiki/Verkefni-2)
+   * [Verkefni 3](https://github.com/EliasHar/Verksmidja/wiki/Verkefni-3)
