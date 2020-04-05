@@ -7,3 +7,4 @@
    * [Datasheets](https://github.com/EliasHar/Verksmidja/wiki/Datasheets)
    * [Verkefni 2](https://github.com/EliasHar/Verksmidja/wiki/Verkefni-2)
    * [Verkefni 3](https://github.com/EliasHar/Verksmidja/wiki/Verkefni-3)
+   * [Verkefni 4](https://github.com/EliasHar/Verksmidja/wiki/VESM2-Verkefni-4)
